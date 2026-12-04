@@ -1,0 +1,42 @@
+/* EmpathyVerse original dark futuristic theme.
+   To switch themes, change the theme import in src/main.jsx to pastel.css. */
+:root {
+  color-scheme: dark;
+  color: #f4f3fa;
+  background: #111629;
+  --bg: #111629;
+  --panel: #1a2138;
+  --panel2: #202943;
+  --muted: #aab3c8;
+  --line: rgba(190,198,230,.14);
+  --violet: #a99aff;
+  --cyan: #77d5d4;
+  --orange: #ffbd86;
+}
+/* The existing styles.css is the dark theme's source of truth. */
+
+
+/* Prototype-matched futuristic dashboard */
+.dashboard-page{background:transparent}
+.dashboard-page .dashboard-title h1{color:#f4f3fa}
+.dashboard-page .dashboard-title h1 em{color:#a99aff}
+.dashboard-page .level-card{background:linear-gradient(115deg,#252e49,#1a2138);border-color:rgba(190,198,230,.14)}
+.dashboard-page .level-card.mastered{border-color:rgba(116,215,180,.4)}
+.dashboard-page .level-art-mini{background:#262341}
+.dashboard-page .metric-card{background:linear-gradient(145deg,#252d4b,#1a2138)}
+.dashboard-page .map-section-title h2{color:#f4f3fa}
+.story-art.story-image{background:#262341}
+
+/* AI Companion — dark futuristic surfaces */
+.main-nav{background:#1a2138;border-color:rgba(190,198,230,.14)}
+.main-nav button{color:#aab3c8}.main-nav button.active{background:linear-gradient(105deg,rgba(169,154,255,.22),rgba(119,213,212,.13));color:#b9aaff}
+.companion-intro h1{color:#f4f3fa}.companion-intro>p{color:#aab3c8}
+.eva-welcome-card{background:linear-gradient(150deg,#252e4a,#1a2138);border-color:rgba(190,198,230,.14)}
+.eva-orbit-art{background:linear-gradient(135deg,rgba(169,154,255,.2),rgba(119,213,212,.13))}
+.eva-welcome-card h2{color:#f4f3fa}.eva-welcome-card>p,.eva-values span{color:#aab3c8}
+.eva-chat-card{background:#1a2138;border-color:rgba(190,198,230,.14)}
+.eva-chat-header{border-color:rgba(190,198,230,.14)}.eva-chat-header strong{color:#f4f3fa}.eva-chat-header span{color:#aab3c8}
+.eva-message-bubble{background:#252e49;color:#e9eaf4}.eva-message-row.user .eva-message-bubble{background:rgba(119,213,212,.13);color:#e2f5f2}
+.eva-chat-composer{background:#111629;border-color:rgba(190,198,230,.14)}.eva-chat-composer input{color:#f4f3fa}
+.eva-starters button{background:#1a2138;border-color:rgba(190,198,230,.14);color:#aab3c8}.eva-safety-note{background:rgba(119,213,212,.08);border-color:rgba(119,213,212,.16)}.eva-safety-note p{color:#aab3c8}.eva-safety-note strong{color:#77d5d4}
+.eva-chat-foot,.eva-trusted-adult{color:#aab3c8}
